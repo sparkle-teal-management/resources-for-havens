@@ -1,0 +1,3 @@
+not really a readme file, but anyway.
+
+resources for games. hosting them here as a test, if it goes well, well, i will be saving some web storage... if not... oh well...
